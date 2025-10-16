@@ -15,8 +15,6 @@ export const ItemViewer = ({ navigation, route }) => {
         wine.type = 'Punaviini'
     } else if (wine.type === 'white') {
         wine.type = 'Valkoviini'
-    } else if (wine.type === 'rose') {
-        wine.type === 'Roseeviini'
     }
 
     const selectItem = (item) => {
